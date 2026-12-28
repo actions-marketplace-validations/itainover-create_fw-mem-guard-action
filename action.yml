@@ -1,5 +1,5 @@
 name: FW Mem Guard Firmware Memory Budgets
-description: Compare GNU Arm ELF/MAP firmware builds, including verified Zephyr and MicroPython examples; enforce Flash/RAM growth budgets in CI.
+description: Compare GNU Arm firmware builds and fail CI when Flash or RAM budgets are exceeded.
 author: itainover-create
 branding:
   icon: shield
@@ -10,7 +10,7 @@ inputs:
     default: firmware.fwmg.json
   version:
     description: Exact CLI release version; floating versions are rejected.
-    default: 0.3.7
+    default: 0.6.0
   cli-archive:
     description: Local original CLI tar.gz; verified against the pinned digest. No network requests when set.
     required: false
